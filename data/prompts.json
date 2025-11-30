@@ -1,0 +1,5 @@
+{
+  "categorization_prompt": "Categorize emails into: Important, Newsletter, Spam, To-Do.\nTo-Do emails must include a direct request requiring user action.",
+  "action_item_prompt": "Extract tasks from the email. Respond in JSON list form like:\n[\n  { \"task\": \"...\", \"deadline\": \"... (or null)\" }\n]",
+  "auto_reply_prompt": "If an email is a meeting request, draft a polite reply asking for an agenda and suggesting a time. Otherwise, reply briefly and professionally."
+}

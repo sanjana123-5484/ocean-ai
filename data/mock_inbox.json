@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "sender": "manager@company.com",
+    "subject": "Sprint Planning Meeting",
+    "body": "Hi, can we schedule a sprint planning meeting for Monday at 10 AM? Please prepare the list of open tickets.",
+    "timestamp": "2025-11-25T09:15:00"
+  },
+  {
+    "id": 2,
+    "sender": "newsletter@technews.com",
+    "subject": "Your weekly tech newsletter",
+    "body": "This week in tech: AI breakthroughs, new frameworks, and more. Click here to read.",
+    "timestamp": "2025-11-24T08:00:00"
+  },
+  {
+    "id": 3,
+    "sender": "spam@randomoffers.com",
+    "subject": "WIN a free iPhone!!!",
+    "body": "Congratulations! You have been selected. Click this suspicious link to claim your prize.",
+    "timestamp": "2025-11-20T17:30:00"
+  },
+  {
+    "id": 4,
+    "sender": "teammate@company.com",
+    "subject": "Project status update",
+    "body": "Here is the latest update on the Alpha project. We completed phase 1; phase 2 is due next Friday.",
+    "timestamp": "2025-11-23T14:45:00"
+  },
+  {
+    "id": 5,
+    "sender": "hr@company.com",
+    "subject": "Policy update and mandatory training",
+    "body": "Please complete the new security training by December 5th. This is mandatory.",
+    "timestamp": "2025-11-22T10:00:00"
+  },
+  {
+    "id": 6,
+    "sender": "client@importantcorp.com",
+    "subject": "Meeting request: project proposal discussion",
+    "body": "Could we meet next week to review the project proposal? Please share an agenda and available time slots.",
+    "timestamp": "2025-11-21T11:30:00"
+  },
+  {
+    "id": 7,
+    "sender": "friend@example.com",
+    "subject": "Weekend plans?",
+    "body": "Hey, are you free this weekend to catch up?",
+    "timestamp": "2025-11-19T18:00:00"
+  },
+  {
+    "id": 8,
+    "sender": "system@jira.com",
+    "subject": "Task assigned: Fix login bug",
+    "body": "You have been assigned a new task: Fix login bug in production environment. Deadline: 2025-11-30.",
+    "timestamp": "2025-11-18T09:00:00"
+  },
+  {
+    "id": 9,
+    "sender": "newsletter@productivitytips.com",
+    "subject": "5 tips to manage your inbox",
+    "body": "Learn how to manage your inbox better with these 5 tips. Unsubscribe if you no longer wish to receive these emails.",
+    "timestamp": "2025-11-17T07:45:00"
+  },
+  {
+    "id": 10,
+    "sender": "cto@company.com",
+    "subject": "Urgent: Production incident review",
+    "body": "We need a detailed incident report for yesterday's outage. Please prepare the document by tomorrow EOD.",
+    "timestamp": "2025-11-26T16:20:00"
+  }
+]
